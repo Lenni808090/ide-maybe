@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" role="img" aria-labelledby="title">
+<title id="title">Terminalausgabe der Suche nach project in ide-maybe</title>
+<rect width="640" height="270" rx="12" fill="#151821"/>
+<rect x="1" y="1" width="638" height="268" rx="11" fill="none" stroke="#424c60"/>
+<g font-family="Consolas, Menlo, monospace" font-size="14" fill="#e7edf5" xml:space="preserve">
+<text x="28" y="27" fill="#a5adc0">ide-maybe / example.cs</text>
+<text x="28" y="52"><tspan fill="#b2a1df">0   </tspan>using System<tspan fill="#f07178">;</tspan></text>
+<text x="28" y="71" fill="#b2a1df">1</text>
+<text x="28" y="90"><tspan fill="#b2a1df">2   </tspan>class Example</text>
+<text x="28" y="109"><tspan fill="#b2a1df">3   </tspan><tspan fill="#f07178">{</tspan></text>
+<text x="28" y="128"><tspan fill="#b2a1df">4       </tspan>static void Main<tspan fill="#f07178">()</tspan></text>
+<text x="28" y="147"><tspan fill="#b2a1df">5       </tspan><tspan fill="#f07178">{</tspan></text>
+<rect x="186" y="154" width="60" height="17" rx="2" fill="#d9af55"/>
+<text x="28" y="166"><tspan fill="#b2a1df">6           </tspan>string <tspan fill="#151821">project</tspan> = <tspan fill="#d9af55">"ide-maybe"</tspan>;</text>
+<rect x="344" y="173" width="61" height="17" rx="2" fill="#f2d077"/>
+<text x="28" y="185"><tspan fill="#b2a1df">7           </tspan>Console.WriteLine(<tspan fill="#d9af55">$"Hallo aus {</tspan><tspan fill="#151821">project</tspan><tspan fill="#d9af55">}!"</tspan>);</text>
+<text x="28" y="204"><tspan fill="#b2a1df">8       </tspan><tspan fill="#f07178">}</tspan></text>
+<text x="28" y="223"><tspan fill="#b2a1df">9   </tspan><tspan fill="#f07178">}</tspan></text>
+<rect x="19" y="240" width="602" height="20" rx="3" fill="#345a92"/>
+<text x="28" y="254">[SEARCH]: project</text><text x="605" y="254" text-anchor="end">Ln 1 / Col 1</text>
+</g>
+</svg>
