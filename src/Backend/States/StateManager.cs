@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
 
 class StateManager {
-	ProgrammState prevProgrammState;
+	ProgrammState prevProgrammState = ProgrammState.FileExplorer;
 	ProgrammState programmState = ProgrammState.FileExplorer;
 	State currentState;
 	EditorState editorState;
