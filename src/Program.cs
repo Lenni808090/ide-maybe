@@ -5,9 +5,8 @@ using System.IO;
 
 class Program {
 	static async Task Main() {
-		StateManager stateManager = new(@"C:\Users\leona\source\repos\ide-maybe");
+		StateManager stateManager = new(Directory.GetCurrentDirectory());
 		await stateManager.StartStateManager();
 	}
 
 }
-
